@@ -4,7 +4,8 @@ $origin = $_SERVER['HTTP_ORIGIN'] ?? '';
 $allowed_origins = [
     'http://localhost:3000',
     'http://localhost:3001',
-    'https://final-project-8c7g.vercel.app'
+    'https://final-project-8c7g.vercel.app',
+    'https://wasantha-eco-husk-solutions.vercel.app'
 ];
 
 // Append rather than replace Vary so cache directives set elsewhere survive.
