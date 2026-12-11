@@ -33,7 +33,7 @@ body {
   -moz-osx-font-smoothing: grayscale;
   background: var(--theme-background);
   color: var(--theme-text);
-  transition: background-color 0.2s ease, color 0.2s ease;
+  transition: background-color 0.2s ease, color 0.3s ease;
 }
 
 html[lang="si"] body {
